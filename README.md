@@ -45,7 +45,7 @@
 <div align="center">
 
 <details>
-  <summary>Menores de 15 para abajo y mayores de 20 para arriba (puede varias), Ragebaiters, Babytalkers, Sarcasticos, Inceles, Homofobicos, Edgys, Aficionados a fandoms/juegos problematicos, Anti-yumes y los que asocian el Yumeship a todo.</summary>
+  <summary>Menores de 15 para abajo y mayores de 20 para arriba (puede varias), Ragebaiters, Babytalkers, Inceles, Homofobicos, Edgys, Aficionados a fandoms/juegos problematicos, Anti-yumes, Copia skins</summary>
 
 <img src="https://i.ibb.co/pzzHcLL/IMG-4965.gif" height="30">
 
