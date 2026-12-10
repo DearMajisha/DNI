@@ -45,9 +45,9 @@
 <div align="center">
 
 <details>
-  <summary>Menores de 15 para abajo y mayores de 20 para arriba (puede varias), Ragebaiters, Babytalkers, Inceles, Homofobicos, Edgys, Aficionados a fandoms/juegos problematicos, Anti-yumes, Copia skins</summary>
+  <summary>Menores de 15 para abajo y mayores de 20 para arriba (puede variar), Ragebaiters, Babytalkers, Inceles, Homofobicos, Edgys, Aficionados a fandoms/juegos problematicos, Anti-yumes, Copia skins</summary>
 
-<img src="https://i.ibb.co/pzzHcLL/IMG-4965.gif" height="30">
+<img src="https://i.postimg.cc/yN3gZzYh/IMG_5817.gif" height="30">
 
 </details>
 
