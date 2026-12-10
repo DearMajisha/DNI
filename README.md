@@ -1,4 +1,10 @@
 
+<div align="center">
+  
+## ***DNI***
+
+<br>
+
 <img src="https://files.catbox.moe/lk2dls.png" width="100%">
 
 <br>
@@ -30,7 +36,7 @@
 <div align="center">
 
 <details>
-  <summary>Ex amigos, conocidos, otro, personas que conozcan a los anteriores</summary>
+  <summary>Ex amigos, conocidos, personas que conozcan a los anteriores</summary>
 
 `me resulta incomodo interactuar con gente del pasado; y si conoces a gente que fue algo mio, tampoco lo intentes.`
 
@@ -39,8 +45,13 @@
 <div align="center">
 
 <details>
-  <summary>Ragebaiters, Babytalkers, Sarcasticos, Inceles, Homofobicos, Edgys, Anti-yumes y los que asocian el Yumeship a todo.</summary>
+  <summary>Menores de 15 para abajo y mayores de 20 para arriba (puede varias), Ragebaiters, Babytalkers, Sarcasticos, Inceles, Homofobicos, Edgys, Aficionados a fandoms/juegos problematicos, Anti-yumes y los que asocian el Yumeship a todo.</summary>
 
 <img src="https://i.ibb.co/pzzHcLL/IMG-4965.gif" height="30">
 
 </details>
+
+<br>
+
+<div align="center">
+<img src="https://64.media.tumblr.com/b35ad22d8d1d88f32b4fc28d31f3f487/1a03627f8a62a116-aa/s400x600/bc81253ad2ab6671e6c472596c9996fcb4f64df0.pnj" height="100">
