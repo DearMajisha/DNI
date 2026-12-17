@@ -29,7 +29,7 @@
 <details>
   <summary>Proshipers, Darkshipers, Comshipers, lolicon, shotacon, problematic ships, sexualizacion de menores</summary>
 
-`no te hare cambiar de mentalidad por que no soy un anti, pero no tolerare verte existiendo alrededor mío porque que repudio con toda mi alma este tipo de cosas. porfavor guardalo para ti.`
+`no te hare cambiar de mentalidad porque no soy un anti, pero no tolerare verte existiendo alrededor mío porque que repudio con toda mi alma este tipo de cosas. porfavor guardalo para ti.`
 
 </details>
 
@@ -45,7 +45,7 @@
 <div align="center">
 
 <details>
-  <summary>Menores de 15 para abajo y mayores de 20 para arriba (puede variar), Ragebaiters, Babytalkers, Inceles, Homofobicos, Edgys, Aficionados a fandoms/juegos problematicos, Anti-yumes, Copia skins, IA users</summary>
+  <summary>Menores de 15 para abajo y mayores de 21 para arriba (puede variar), Ragebaiters, Babytalkers, Inceles, Homofobicos, Edgys, Aficionados a fandoms/juegos problematicos, Anti-yumes, Yumes de personajes menores de edad, Extremistas en temas politicos y de religión, Copia skins, IA users, Pretendientes a relaciones parasociales, Contactarme solo cuando necesites ayuda</summary>
 
 <img src="https://i.postimg.cc/yN3gZzYh/IMG_5817.gif" height="30">
 
