@@ -29,7 +29,7 @@
 <details>
   <summary>Proshipers, Darkshipers, Comshipers, lolicon, shotacon, problematic ships, sexualizacion de menores</summary>
 
-`no te hare cambiar de mentalidad porque no soy un anti, pero no tolerare verte existiendo alrededor mío porque que repudio con toda mi alma este tipo de cosas. porfavor guardalo para ti.`
+`no tolerare verte existiendo alrededor mío porque que repudio con toda mi alma este tipo de cosas. porfavor guardalo para ti.`
 
 </details>
 
